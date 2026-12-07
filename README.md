@@ -12,3 +12,5 @@ Learning Git and GitHub through practical exercises.
 - A repository holds project files and their recorded history.
 - A commit records a checkpoint in that history.
 - GitHub hosts repositories online.
+
+- - I created my first README and committed it on GitHub.
